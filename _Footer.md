@@ -1,1 +1,1 @@
-Esto es un fooder
+Esto es un footer
